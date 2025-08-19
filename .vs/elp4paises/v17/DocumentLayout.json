@@ -1,0 +1,597 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\frmconsultacidades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|solutionrelative:elp4paises\\frmconsultacidades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\frmcadastrosestados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|solutionrelative:elp4paises\\frmcadastrosestados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\frmconsultacidades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|solutionrelative:elp4paises\\frmconsultacidades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|c:\\users\\james\\documents\\elp4paises\\elp4paises\\elp4paises\\frmconsultaestados.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|solutionrelative:elp4paises\\frmconsultaestados.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\frmpai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|solutionrelative:elp4paises\\frmpai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|c:\\users\\james\\documents\\elp4paises\\elp4paises\\elp4paises\\frmconsultaestados.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|solutionrelative:elp4paises\\frmconsultaestados.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\frmconsultapaises.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|solutionrelative:elp4paises\\frmconsultapaises.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\frmconsultapaises.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|solutionrelative:elp4paises\\frmconsultapaises.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\frmcadastrospaises.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|solutionrelative:elp4paises\\frmcadastrospaises.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\frmconsultapaises.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|solutionrelative:elp4paises\\frmconsultapaises.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\frmcadastrosestados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|solutionrelative:elp4paises\\frmcadastrosestados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\frmcadastrospaises.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|solutionrelative:elp4paises\\frmcadastrospaises.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\frmpai.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|solutionrelative:elp4paises\\frmpai.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|solutionrelative:elp4paises\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|solutionrelative:elp4paises\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\frmpai.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|solutionrelative:elp4paises\\frmpai.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|c:\\users\\james\\documents\\elp4paises\\elp4paises\\elp4paises\\frmconsultapaises.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|solutionrelative:elp4paises\\frmconsultapaises.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\frmcadastrospaises.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|solutionrelative:elp4paises\\frmcadastrospaises.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\frmcadastroscidades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|solutionrelative:elp4paises\\frmcadastroscidades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\frmcadastroscidades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|solutionrelative:elp4paises\\frmcadastroscidades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|solutionrelative:elp4paises\\controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\cidades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|solutionrelative:elp4paises\\cidades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|c:\\users\\james\\documents\\elp4paises\\elp4paises\\elp4paises\\frmconsultaestados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|solutionrelative:elp4paises\\frmconsultaestados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\frmconsultaestados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|solutionrelative:elp4paises\\frmconsultaestados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\estados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|solutionrelative:elp4paises\\estados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\interfaces.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|solutionrelative:elp4paises\\interfaces.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\frmcadastrosestados.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|solutionrelative:elp4paises\\frmcadastrosestados.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\frmcadastrospaises.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|solutionrelative:elp4paises\\frmcadastrospaises.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\frmpai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|solutionrelative:elp4paises\\frmpai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\frmconsulta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|solutionrelative:elp4paises\\frmconsulta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\frmconsulta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|solutionrelative:elp4paises\\frmconsulta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\frmcadastros.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|solutionrelative:elp4paises\\frmcadastros.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\frmcadastros.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|solutionrelative:elp4paises\\frmcadastros.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\pai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|solutionrelative:elp4paises\\pai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\paises.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F8BE171-7D08-4F0B-B357-50B89B4C5192}|elp4paises\\elp4paises.csproj|solutionrelative:elp4paises\\paises.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FrmConsultaPaises.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmConsultaPaises.cs",
+              "RelativeDocumentMoniker": "elp4paises\\FrmConsultaPaises.cs",
+              "ToolTip": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmConsultaPaises.cs [Design]",
+              "RelativeToolTip": "elp4paises\\FrmConsultaPaises.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T22:35:13.428Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrmConsultaCidades.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmConsultaCidades.cs",
+              "RelativeDocumentMoniker": "elp4paises\\FrmConsultaCidades.cs",
+              "ToolTip": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmConsultaCidades.cs [Design]",
+              "RelativeToolTip": "elp4paises\\FrmConsultaCidades.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T17:50:48.462Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FrmConsultaCidades.cs",
+              "DocumentMoniker": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmConsultaCidades.cs",
+              "RelativeDocumentMoniker": "elp4paises\\FrmConsultaCidades.cs",
+              "ToolTip": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmConsultaCidades.cs",
+              "RelativeToolTip": "elp4paises\\FrmConsultaCidades.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAqwEMAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T17:51:31.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmCadastrosEstados.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmCadastrosEstados.cs",
+              "RelativeDocumentMoniker": "elp4paises\\FrmCadastrosEstados.cs",
+              "ToolTip": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmCadastrosEstados.cs [Design]",
+              "RelativeToolTip": "elp4paises\\FrmCadastrosEstados.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T18:30:50.475Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FrmConsultaEstados.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmConsultaEstados.Designer.cs",
+              "RelativeDocumentMoniker": "elp4paises\\FrmConsultaEstados.Designer.cs",
+              "ToolTip": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmConsultaEstados.Designer.cs",
+              "RelativeToolTip": "elp4paises\\FrmConsultaEstados.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T18:24:34.935Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FrmConsultaEstados.resx",
+              "DocumentMoniker": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmConsultaEstados.resx",
+              "RelativeDocumentMoniker": "elp4paises\\FrmConsultaEstados.resx",
+              "ToolTip": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmConsultaEstados.resx",
+              "RelativeToolTip": "elp4paises\\FrmConsultaEstados.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-08-18T18:24:37.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FrmPai.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmPai.cs",
+              "RelativeDocumentMoniker": "elp4paises\\FrmPai.cs",
+              "ToolTip": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmPai.cs [Design]",
+              "RelativeToolTip": "elp4paises\\FrmPai.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T01:14:52.185Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FrmConsultaPaises.cs",
+              "DocumentMoniker": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmConsultaPaises.cs",
+              "RelativeDocumentMoniker": "elp4paises\\FrmConsultaPaises.cs",
+              "ToolTip": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmConsultaPaises.cs",
+              "RelativeToolTip": "elp4paises\\FrmConsultaPaises.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAgwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T22:36:42.361Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FrmCadastrosPaises.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmCadastrosPaises.cs",
+              "RelativeDocumentMoniker": "elp4paises\\FrmCadastrosPaises.cs",
+              "ToolTip": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmCadastrosPaises.cs [Design]",
+              "RelativeToolTip": "elp4paises\\FrmCadastrosPaises.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T18:29:14.345Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FrmConsultaPaises.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmConsultaPaises.Designer.cs",
+              "RelativeDocumentMoniker": "elp4paises\\FrmConsultaPaises.Designer.cs",
+              "ToolTip": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmConsultaPaises.Designer.cs",
+              "RelativeToolTip": "elp4paises\\FrmConsultaPaises.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T23:01:00.942Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FrmCadastrosEstados.cs",
+              "DocumentMoniker": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmCadastrosEstados.cs",
+              "RelativeDocumentMoniker": "elp4paises\\FrmCadastrosEstados.cs",
+              "ToolTip": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmCadastrosEstados.cs",
+              "RelativeToolTip": "elp4paises\\FrmCadastrosEstados.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T16:41:38.03Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FrmCadastrosPaises.resx",
+              "DocumentMoniker": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmCadastrosPaises.resx",
+              "RelativeDocumentMoniker": "elp4paises\\FrmCadastrosPaises.resx",
+              "ToolTip": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmCadastrosPaises.resx",
+              "RelativeToolTip": "elp4paises\\FrmCadastrosPaises.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-08-16T23:14:00.787Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FrmPai.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmPai.Designer.cs",
+              "RelativeDocumentMoniker": "elp4paises\\FrmPai.Designer.cs",
+              "ToolTip": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmPai.Designer.cs",
+              "RelativeToolTip": "elp4paises\\FrmPai.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T17:35:39.22Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FrmPrincipal.cs",
+              "DocumentMoniker": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmPrincipal.cs",
+              "RelativeDocumentMoniker": "elp4paises\\FrmPrincipal.cs",
+              "ToolTip": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmPrincipal.cs",
+              "RelativeToolTip": "elp4paises\\FrmPrincipal.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwDsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T00:41:05.552Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FrmPrincipal.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmPrincipal.cs",
+              "RelativeDocumentMoniker": "elp4paises\\FrmPrincipal.cs",
+              "ToolTip": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmPrincipal.cs [Design]",
+              "RelativeToolTip": "elp4paises\\FrmPrincipal.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T00:34:34.869Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "FrmPai.resx",
+              "DocumentMoniker": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmPai.resx",
+              "RelativeDocumentMoniker": "elp4paises\\FrmPai.resx",
+              "ToolTip": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmPai.resx",
+              "RelativeToolTip": "elp4paises\\FrmPai.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-08-15T17:35:42.232Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "FrmConsultaPaises.resx",
+              "DocumentMoniker": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmConsultaPaises.resx",
+              "RelativeDocumentMoniker": "elp4paises\\FrmConsultaPaises.resx",
+              "ToolTip": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmConsultaPaises.resx",
+              "RelativeToolTip": "elp4paises\\FrmConsultaPaises.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-08-18T18:19:39.23Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FrmCadastrosPaises.cs",
+              "DocumentMoniker": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmCadastrosPaises.cs",
+              "RelativeDocumentMoniker": "elp4paises\\FrmCadastrosPaises.cs",
+              "ToolTip": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmCadastrosPaises.cs",
+              "RelativeToolTip": "elp4paises\\FrmCadastrosPaises.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAA3wFAAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T18:50:01.133Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "FrmCadastrosCidades.cs",
+              "DocumentMoniker": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmCadastrosCidades.cs",
+              "RelativeDocumentMoniker": "elp4paises\\FrmCadastrosCidades.cs",
+              "ToolTip": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmCadastrosCidades.cs",
+              "RelativeToolTip": "elp4paises\\FrmCadastrosCidades.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAA7wBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T18:24:00.981Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "FrmCadastrosCidades.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmCadastrosCidades.cs",
+              "RelativeDocumentMoniker": "elp4paises\\FrmCadastrosCidades.cs",
+              "ToolTip": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmCadastrosCidades.cs [Design]",
+              "RelativeToolTip": "elp4paises\\FrmCadastrosCidades.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T18:32:12.266Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Cidades.cs",
+              "DocumentMoniker": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\Cidades.cs",
+              "RelativeDocumentMoniker": "elp4paises\\Cidades.cs",
+              "ToolTip": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\Cidades.cs",
+              "RelativeToolTip": "elp4paises\\Cidades.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T14:22:12.824Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "FrmConsultaEstados.cs",
+              "DocumentMoniker": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmConsultaEstados.cs",
+              "RelativeDocumentMoniker": "elp4paises\\FrmConsultaEstados.cs",
+              "ToolTip": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmConsultaEstados.cs",
+              "RelativeToolTip": "elp4paises\\FrmConsultaEstados.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAUwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T18:20:17.292Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "FrmConsultaEstados.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmConsultaEstados.cs",
+              "RelativeDocumentMoniker": "elp4paises\\FrmConsultaEstados.cs",
+              "ToolTip": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmConsultaEstados.cs [Design]",
+              "RelativeToolTip": "elp4paises\\FrmConsultaEstados.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T02:44:19.786Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Estados.cs",
+              "DocumentMoniker": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\Estados.cs",
+              "RelativeDocumentMoniker": "elp4paises\\Estados.cs",
+              "ToolTip": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\Estados.cs",
+              "RelativeToolTip": "elp4paises\\Estados.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T14:16:31.863Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "FrmCadastrosEstados.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmCadastrosEstados.Designer.cs",
+              "RelativeDocumentMoniker": "elp4paises\\FrmCadastrosEstados.Designer.cs",
+              "ToolTip": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmCadastrosEstados.Designer.cs",
+              "RelativeToolTip": "elp4paises\\FrmCadastrosEstados.Designer.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAMwGcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T19:10:53.991Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Interfaces.cs",
+              "DocumentMoniker": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\Interfaces.cs",
+              "RelativeDocumentMoniker": "elp4paises\\Interfaces.cs",
+              "ToolTip": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\Interfaces.cs",
+              "RelativeToolTip": "elp4paises\\Interfaces.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAD4vyUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T01:24:02.689Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "FrmCadastrosPaises.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmCadastrosPaises.Designer.cs",
+              "RelativeDocumentMoniker": "elp4paises\\FrmCadastrosPaises.Designer.cs",
+              "ToolTip": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmCadastrosPaises.Designer.cs",
+              "RelativeToolTip": "elp4paises\\FrmCadastrosPaises.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T23:14:11.97Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "FrmPai.cs",
+              "DocumentMoniker": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmPai.cs",
+              "RelativeDocumentMoniker": "elp4paises\\FrmPai.cs",
+              "ToolTip": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmPai.cs",
+              "RelativeToolTip": "elp4paises\\FrmPai.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAgwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T22:26:49.401Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "FrmConsulta.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmConsulta.cs",
+              "RelativeDocumentMoniker": "elp4paises\\FrmConsulta.cs",
+              "ToolTip": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmConsulta.cs [Design]",
+              "RelativeToolTip": "elp4paises\\FrmConsulta.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T01:29:11.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "FrmConsulta.cs",
+              "DocumentMoniker": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmConsulta.cs",
+              "RelativeDocumentMoniker": "elp4paises\\FrmConsulta.cs",
+              "ToolTip": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmConsulta.cs",
+              "RelativeToolTip": "elp4paises\\FrmConsulta.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAA4wBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T01:34:18.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "FrmCadastros.cs",
+              "DocumentMoniker": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmCadastros.cs",
+              "RelativeDocumentMoniker": "elp4paises\\FrmCadastros.cs",
+              "ToolTip": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmCadastros.cs",
+              "RelativeToolTip": "elp4paises\\FrmCadastros.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAzwBYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T18:19:20.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "FrmCadastros.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmCadastros.cs",
+              "RelativeDocumentMoniker": "elp4paises\\FrmCadastros.cs",
+              "ToolTip": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\FrmCadastros.cs [Design]",
+              "RelativeToolTip": "elp4paises\\FrmCadastros.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T18:00:41.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Pai.cs",
+              "DocumentMoniker": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\Pai.cs",
+              "RelativeDocumentMoniker": "elp4paises\\Pai.cs",
+              "ToolTip": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\Pai.cs",
+              "RelativeToolTip": "elp4paises\\Pai.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwDYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T00:50:49.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Paises.cs",
+              "DocumentMoniker": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\Paises.cs",
+              "RelativeDocumentMoniker": "elp4paises\\Paises.cs",
+              "ToolTip": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\Paises.cs",
+              "RelativeToolTip": "elp4paises\\Paises.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T01:02:51.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Controller.cs",
+              "DocumentMoniker": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\Controller.cs",
+              "RelativeDocumentMoniker": "elp4paises\\Controller.cs",
+              "ToolTip": "C:\\Users\\james\\Documents\\elp4paises\\elp4paises\\elp4paises\\Controller.cs",
+              "RelativeToolTip": "elp4paises\\Controller.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T14:28:32.776Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
